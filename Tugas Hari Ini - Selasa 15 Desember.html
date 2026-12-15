@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tugas Hari Ini: Selasa 15 Desember</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;700&display=swap">
+<style>
+:root{--bg:#f4ecd8;--card:#fffaf0;--ink:#1f2933;--mute:#52606d;--line:#d9ccaa;--acc:#1f5f5b;--accink:#fff;--ok:#2e7d32;--okbg:#e3f1df;--warn:#8a4b08;--warnbg:#fdebc8;--now:#ffe9a8;--fs:22px}
+body.t-hijau{--bg:#e4efe3;--card:#f6fbf4;--ink:#17301c;--mute:#46604b;--line:#b9d1bb;--acc:#25623a;--okbg:#d7ecd5;--now:#fff0b3}
+body.t-gelap{--bg:#1b2229;--card:#26303a;--ink:#f1ece0;--mute:#b9c2cc;--line:#3b4854;--acc:#f0c15a;--accink:#1b2229;--ok:#8fd18f;--okbg:#27402b;--warn:#ffcf8a;--warnbg:#4a3a1c;--now:#4a4220}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Lexend',Verdana,Tahoma,'DejaVu Sans',sans-serif;font-size:var(--fs);line-height:1.65;letter-spacing:.01em}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+h1{font-size:1.35em;margin:6px 0 2px;line-height:1.25}
+h2{font-size:1.15em;margin:0 0 8px}
+.sub{color:var(--mute);font-size:.85em;margin:0 0 12px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:14px 16px;margin:12px 0}
+.clock{font-size:1.9em;font-weight:700;letter-spacing:.02em}
+.next{font-weight:700;color:var(--acc)}
+.btn{font:inherit;font-weight:700;min-height:52px;padding:8px 16px;border-radius:14px;border:2px solid var(--acc);background:var(--card);color:var(--acc);cursor:pointer}
+.btn.pri{background:var(--acc);color:var(--accink)}
+.btn.on{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.tab{font:inherit;font-weight:700;min-height:64px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;line-height:1.25;padding:6px}
+.tab small{display:block;font-weight:400;font-size:.7em;color:var(--mute)}
+.tab[aria-selected=true]{background:var(--acc);color:var(--accink);border-color:var(--acc)}
+.tab[aria-selected=true] small{color:var(--accink)}
+.bar{height:16px;background:var(--line);border-radius:10px;overflow:hidden;margin:6px 0}
+.bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .3s}
+.slot{border-left:10px solid var(--line)}
+.slot.now{background:var(--now);border-left-color:var(--acc)}
+.slot.done{border-left-color:var(--ok)}
+.time{font-size:1.2em;font-weight:700}
+.tag{display:inline-block;font-size:.72em;font-weight:700;padding:1px 10px;border-radius:20px;background:var(--line);color:var(--ink);margin-left:6px;vertical-align:middle}
+.tag.k10{background:#cfe6f2;color:#0d3b52}.tag.k11{background:#f6d9c4;color:#5a2b07}.tag.k12{background:#dccdf0;color:#3a1d63}
+body.t-gelap .tag.k10,body.t-gelap .tag.k11,body.t-gelap .tag.k12{color:#1b2229}
+label.chk{display:flex;gap:12px;align-items:flex-start;padding:8px 0;cursor:pointer}
+label.chk input{flex:none;width:30px;height:30px;margin-top:3px;accent-color:var(--acc)}
+.ots{border-top:1px dashed var(--line)}
+.ots:first-of-type{border-top:0}
+.small{font-size:.8em;color:var(--mute)}
+.alert{background:var(--warnbg);border:2px solid var(--warn);color:var(--ink);border-radius:14px;padding:10px 14px;margin:12px 0;font-size:.85em}
+ul.t{margin:6px 0;padding-left:1.2em}
+ul.t li{margin:4px 0}
+#ov{position:fixed;inset:0;background:rgba(15,20,25,.82);display:none;align-items:center;justify-content:center;padding:18px;z-index:9}
+#ov.show{display:flex}
+#ov .box{background:var(--card);color:var(--ink);border:4px solid var(--acc);border-radius:20px;padding:22px;max-width:520px;width:100%;text-align:center;animation:pulse 1s infinite}
+#ov h2{font-size:1.5em}
+#ov p{margin:8px 0 18px}
+@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(240,193,90,.55)}}
+@media (prefers-reduced-motion:reduce){#ov .box{animation:none}}
+.tm{display:flex;gap:12px;align-items:center;margin:0 0 8px 42px;flex-wrap:wrap}.td{font-size:1.35em;font-weight:700;font-variant-numeric:tabular-nums}.td.warn{color:var(--warn)}.td.over{color:#b3261e}body.t-gelap .td.over{color:#ff8a80}.tb{min-height:48px}
+.fsz{display:flex;gap:8px;align-items:center}
+.btn:focus-visible,.tab:focus-visible,input:focus-visible{outline:4px solid #e08a00;outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Tugas Hari Ini · Selasa, 15 Desember</h1>
+  <div class="card" style="background:var(--acc);color:var(--accink);border-color:var(--acc)"><div style="font-size:1.6em;font-weight:700;line-height:1.2">LANTAI 2</div><div>Stand by · mulai pukul 11.00 sampai 16.00</div></div>
+  <p class="sub">Bu Retno (Bu Enno) · jadwal sudah diperbarui</p>
+
+  <div class="card">
+    <div class="clock" id="clock">--:--:--</div>
+    <div id="dateLine" class="small"></div>
+    <div class="next" id="nextLine">Memuat…</div>
+  </div>
+
+  <div class="card">
+    <div class="row">
+      <button class="btn pri" id="armBtn" type="button">🔔 Aktifkan pengingat</button>
+      <button class="btn" id="testBtn" type="button">Tes bunyi</button>
+    </div>
+    <p class="small" id="armNote">Tekan tombol hijau di atas sekali, lalu biarkan halaman ini terbuka dan layar HP menyala. Pengingat berbunyi sesuai jam di HP.</p>
+    <div class="row" style="margin-top:8px">
+      <span class="fsz"><button class="btn" id="fMin" type="button" aria-label="Perkecil huruf">A−</button><button class="btn" id="fPlus" type="button" aria-label="Perbesar huruf">A+</button></span>
+      <button class="btn" data-theme="" type="button">Krem</button>
+      <button class="btn" data-theme="hijau" type="button">Hijau</button>
+      <button class="btn" data-theme="gelap" type="button">Gelap</button>
+    </div>
+  </div>
+
+  <div id="tabs" hidden></div>
+  <div id="day"></div>
+
+  <div class="alert">Pengingat hanya berbunyi saat halaman ini terbuka. Kalau HP terkunci atau halaman ditutup, bunyi bisa tidak keluar. Untuk cadangan, pasang juga alarm di HP.</div>
+</div>
+
+<div id="ov" role="alertdialog" aria-modal="true" aria-labelledby="ovT">
+  <div class="box"><h2 id="ovT"></h2><p id="ovM"></p><button class="btn pri" id="ovB" type="button" style="width:100%">Oke, sudah saya lihat</button></div>
+</div>
+
+<script>
+var DAYS=[{d:'2026-12-15',tab:'Selasa',tgl:'15 Des',kind:'duty',pos:'Stand by lantai 2',kelas:'kelas 10 dan 11',shift:'Shift 2 · 11.00–16.00',rekan:['Registrasi lantai 1: Bu Urfah','Stand by lantai 3: Bu Mudza','Piket zoom: Bu Devi'],serah:'Bu Deka (Shift 1, lantai 2)',
+ info:'Jadwal sudah disesuaikan dengan screenshot terbaru. Florencia Nafeza (10 Salimah) pindah ke Kamis 17 Des 09.00. Nayla Diandra Andrian (11 Rafifah) pindah ke Kamis 17 Des 07.30. Rania Kemala Mecca (11 Rafifah) pindah ke Rabu 16 Des 07.30. Nurudzihni Zhafirah pindah ke 13.50. Sarah Syakirah (10 Salimah) pindah ke 14.30; lamanya belum tertulis, dipakai 30 menit. Ananda Zyan Alexia (10 Hanifah) pindahan dari Rabu. Raihana Alaya Zakira (11 Hasanah, halaqah Bu Aulia) masuk 15.15–15.45.',
+ slots:[
+ {a:'11:20',b:'11:50',ots:[['Aisya Leandra Elois','10 Hanifah',10],['Azuma Zayan Faqiha','11 Hasanah',11]]},
+ {a:'13:00',b:'13:30',ots:[['Tengku Aisyah Izzatunnisa','10 Hanifah',10],['Alyssia Annia Azzahra','10 Salimah',10],['Falisha Aira Wibowo','11 Hasanah',11]]},
+ {a:'13:50',b:'14:20',ots:[['Ananda Zyan Alexia','10 Hanifah',10,'pindahan dari Rabu'],['Nurudzihni Zhafirah','11 Rafifah',11,'pindah dari 11.20'],['Nabila Ainun Jamilah','11 Hasanah',11]]},
+ {a:'14:30',b:'15:00',ots:[['Sarah Syakirah','10 Salimah',10,'pindah dari 08.50, lama slot dianggap 30 menit']]},
+ {a:'14:40',b:'15:10',ots:[['Zara Azalia Putri Raditya','11 Rafifah',11]]},
+ {a:'15:15',b:'15:45',ots:[['Raihana Alaya Zakira','11 Hasanah',11,'halaqah Bu Aulia']]}]}
+];
+function $(i){return document.getElementById(i)}
+function esc(t){var d=document.createElement('div');d.textContent=t;return d.innerHTML}
+var store={get:function(k,def){try{var v=localStorage.getItem(k);return v==null?def:JSON.parse(v)}catch(e){return def}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+var done=store.get('rapor_done2',{}),fired=store.get('rapor_fired2',{}),fs=store.get('rapor_fs',22),theme=store.get('rapor_theme',''),armed=false;
+function sub(t,m){var p=t.split(':');var n=+p[0]*60+ +p[1]-m;return ('0'+Math.floor(n/60)).slice(-2)+':'+('0'+n%60).slice(-2)}
+function fmt(t){return t.replace(':','.')}
+function events(day){
+ if(day.kind!=='duty')return[];
+ var ev=[{t:'10:50',ti:'Bersiap ke posisi',m:'Sebentar lagi Shift 2 mulai. Menuju '+day.pos+' dan temui '+day.serah+' untuk serah terima.',k:'prep'},
+ {t:'11:00',ti:'Shift 2 dimulai',m:'Mulai tugas: '+day.pos+'. Arahkan OTS '+day.kelas+' dan jadi time keeper.',k:'shift'}];
+ day.slots.forEach(function(s,i){
+  ev.push({t:sub(s.a,10),ti:'Slot '+fmt(s.a)+' hampir mulai',m:'Siapkan arahan untuk '+s.ots.length+' OTS: '+s.ots.map(function(o){return o[0]}).join(', ')+'.',k:'s'+i+'a'});
+  ev.push({t:sub(s.b,5),ti:'Tanda 5 menit lagi',m:'Slot '+fmt(s.a)+'–'+fmt(s.b)+' berakhir 5 menit lagi. Beri tanda ke ruang pembagian rapor.',k:'s'+i+'b'});
+  ev.push({t:s.b,ti:'Waktu habis',m:'Slot '+fmt(s.a)+'–'+fmt(s.b)+' selesai. Beri tanda waktu habis dan arahkan OTS berikutnya.',k:'s'+i+'c'});
+ });
+ ev.push({t:'16:00',ti:'Shift selesai',m:'Tugas hari ini selesai. Terima kasih, Bu Retno.',k:'end'});
+ return ev}
+// audio
+var ac=null,ringTimer=null;
+function ctx(){if(!ac){var C=window.AudioContext||window.webkitAudioContext;if(C)ac=new C()}if(ac&&ac.state==='suspended')ac.resume();return ac}
+function melody(){var a=ctx();if(!a)return;var n=[523.25,659.25,783.99,1046.5,783.99,659.25,523.25,659.25,783.99,1046.5],t=a.currentTime+.05;
+ n.forEach(function(f,i){var o=a.createOscillator(),g=a.createGain();o.type='triangle';o.frequency.value=f;o.connect(g);g.connect(a.destination);var s=t+i*.22;g.gain.setValueAtTime(0,s);g.gain.linearRampToValueAtTime(.35,s+.03);g.gain.exponentialRampToValueAtTime(.001,s+.3);o.start(s);o.stop(s+.32)});
+ try{if(navigator.vibrate)navigator.vibrate([300,150,300,150,300])}catch(e){}}
+function startRing(){stopRing();melody();var c=0;ringTimer=setInterval(function(){c++;if(c>=10){stopRing();return}melody()},3000)}
+function stopRing(){if(ringTimer){clearInterval(ringTimer);ringTimer=null}}
+function show(ti,m){if($('ov').classList.contains('show')){$('ovT').textContent='Beberapa pengingat';$('ovM').textContent=$('ovM').textContent+' | '+m}else{$('ovT').textContent=ti;$('ovM').textContent=m}$('ov').classList.add('show');startRing();
+ try{if('Notification' in window&&Notification.permission==='granted')new Notification(ti,{body:m})}catch(e){}}
+$('ovB').onclick=function(){stopRing();$('ov').classList.remove('show')};
+var wake=null;
+function keepAwake(){try{if(navigator.wakeLock){navigator.wakeLock.request('screen').then(function(w){wake=w}).catch(function(){})}}catch(e){}}
+document.addEventListener('visibilitychange',function(){if(armed&&document.visibilityState==='visible')keepAwake()});
+$('armBtn').onclick=function(){ctx();armed=true;keepAwake();
+ try{if('Notification' in window&&Notification.permission==='default')Notification.requestPermission()}catch(e){}
+ $('armBtn').textContent='🔔 Pengingat aktif';$('armBtn').classList.add('on');$('armBtn').classList.remove('pri');
+ $('armNote').textContent='Pengingat aktif. Biarkan halaman ini terbuka dan layar menyala.';melody()};
+$('testBtn').onclick=function(){melody()};
+// ui
+function applyLook(){document.documentElement.style.setProperty('--fs',fs+'px');document.body.className=theme?'t-'+theme:''}
+$('fPlus').onclick=function(){fs=Math.min(32,fs+2);store.set('rapor_fs',fs);applyLook()};
+$('fMin').onclick=function(){fs=Math.max(16,fs-2);store.set('rapor_fs',fs);applyLook()};
+Array.prototype.forEach.call(document.querySelectorAll('[data-theme]'),function(b){b.onclick=function(){theme=b.getAttribute('data-theme');store.set('rapor_theme',theme);applyLook()}});
+var timers=store.get('rapor_timers2',{}),DUR=1800;
+function tmFmt(n){n=Math.abs(n);return ('0'+Math.floor(n/60)).slice(-2)+':'+('0'+n%60).slice(-2)}
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.tb');if(!b)return;var w=b.parentNode,k=w.getAttribute('data-t');
+ if(timers[k]){delete timers[k]}else{ctx();timers[k]=Date.now();delete fired[k+'|t5'];delete fired[k+'|t0'];store.set('rapor_fired2',fired)}store.set('rapor_timers2',timers);tickTimers()});
+function tickTimers(){Array.prototype.forEach.call(document.querySelectorAll('.tm'),function(w){var k=w.getAttribute('data-t'),n=w.getAttribute('data-n'),b=w.querySelector('.tb'),d=w.querySelector('.td');
+ if(!timers[k]){b.textContent='▶ Mulai timer 30 menit';d.textContent='';d.className='td';return}
+ var rem=DUR-Math.floor((Date.now()-timers[k])/1000);b.textContent='■ Berhenti';
+ if(rem>0){d.textContent='Sisa '+tmFmt(rem);d.className='td'+(rem<=300?' warn':'')}else{d.textContent='Waktu habis +'+tmFmt(rem);d.className='td over'}
+ var f5=k+'|t5',f0=k+'|t0';
+ if(rem<=300&&rem>0&&!fired[f5]){fired[f5]=1;store.set('rapor_fired2',fired);show('Timer: 5 menit lagi',n+' tinggal 5 menit.')}
+ if(rem<=0&&!fired[f0]){fired[f0]=1;store.set('rapor_fired2',fired);show('Timer: waktu habis',n+' sudah 30 menit. Beri tanda waktu habis.')}})}
+var cur=null;
+function todayStr(){var d=new Date();return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+function nowMin(){var d=new Date();return d.getHours()*60+d.getMinutes()}
+function toMin(t){var p=t.split(':');return +p[0]*60+ +p[1]}
+function buildTabs(){var t=$('tabs');t.innerHTML='';DAYS.forEach(function(d,i){var b=document.createElement('button');b.className='tab';b.type='button';b.setAttribute('role','tab');b.innerHTML=esc(d.tab)+'<small>'+esc(d.tgl)+'</small>';b.onclick=function(){cur=i;render()};b.setAttribute('aria-selected',i===cur);t.appendChild(b)})}
+function total(day){var n=0;day.slots.forEach(function(s,i){n+=2+s.ots.length});return n+3}
+function keys(day){var k=[day.d+'|serah',day.d+'|reg'];day.slots.forEach(function(s,i){s.ots.forEach(function(o,j){k.push(day.d+'|s'+i+'o'+j)});k.push(day.d+'|s'+i+'b');k.push(day.d+'|s'+i+'c')});k.push(day.d+'|end');return k}
+function chk(key,text){return '<label class="chk"><input type="checkbox" data-k="'+key+'"'+(done[key]?' checked':'')+'><span>'+text+'</span></label>'}
+function render(){
+ buildTabs();var day=DAYS[cur],h='';
+ if(day.kind==='free'){h='<div class="card"><h2>Senin, 14 Desember</h2><p>Tidak ada tugas petugas rapor untuk Ibu hari ini. Tugas Ibu mulai Selasa, 15 Desember (Shift 2).</p></div>'}
+ else{
+  h+='<div class="card"><h2>'+esc(day.tab)+', '+esc(day.tgl)+' 2026 · '+esc(day.pos)+'</h2><p><b>'+esc(day.shift)+'</b></p>'
+   +'<p class="small">Tugas: arahkan OTS '+esc(day.kelas)+' ke ruang pembagian rapor. Jadi time keeper: beri tanda 5 menit sebelum waktu berakhir dan saat waktu berakhir.</p>'
+   +'<p class="small">Rekan hari ini: '+day.rekan.map(esc).join(' · ')+'</p>'+(day.info?'<div class="alert"><b>Update jadwal:</b> '+esc(day.info)+'</div>':'')
+   +'<div class="bar"><i id="pbar"></i></div><div class="small" id="ptxt"></div>'
+   +chk(day.d+'|serah','Serah terima dengan '+esc(day.serah)+' (10.50–11.00)')+chk(day.d+'|reg','Pastikan registrasi lantai 1 jalan dan OTS naik sesuai slot')+'</div>';
+  day.slots.forEach(function(s,i){
+   h+='<div class="card slot" id="slot'+i+'" data-a="'+s.a+'" data-b="'+s.b+'"><div class="time">'+fmt(s.a)+'–'+fmt(s.b)+' <span class="small">· '+s.ots.length+' OTS</span></div><div class="small">Pengingat: '+fmt(sub(s.a,10))+' siap · '+fmt(sub(s.b,5))+' tanda 5 menit · '+fmt(s.b)+' waktu habis</div>'
+   +'<div style="margin-top:6px">'+s.ots.map(function(o,j){var kk=day.d+'|s'+i+'o'+j;return '<div class="ots">'+chk(kk,esc(o[0])+' <span class="tag k'+o[2]+'">'+esc(o[1])+'</span>'+(o[3]?' <span class="small">· '+esc(o[3])+'</span>':''))+'<div class="tm" data-t="'+kk+'" data-n="'+esc(o[0])+'"><button class="btn tb" type="button">▶ Mulai timer 30 menit</button><span class="td" aria-live="off"></span></div></div>'}).join('')+'</div>'
+   +'<div class="ots">'+chk(day.d+'|s'+i+'b','Sudah beri tanda 5 menit')+chk(day.d+'|s'+i+'c','Sudah beri tanda waktu habis')+'</div></div>'});
+  h+='<div class="card">'+chk(day.d+'|end','Shift selesai (16.00)')+'</div>'}
+ $('day').innerHTML=h;
+ Array.prototype.forEach.call(document.querySelectorAll('input[data-k]'),function(c){c.onchange=function(){var kx=c.getAttribute('data-k');done[kx]=c.checked;store.set('rapor_done2',done);if(c.checked&&timers[kx]){delete timers[kx];store.set('rapor_timers2',timers)}progress();mark()}});
+ progress();mark()}
+function progress(){var day=DAYS[cur];if(day.kind!=='duty')return;var ks=keys(day),n=ks.filter(function(k){return done[k]}).length;$('pbar').style.width=(n/ks.length*100)+'%';$('ptxt').textContent=n+' dari '+ks.length+' langkah selesai'}
+function mark(){var day=DAYS[cur];if(day.kind!=='duty')return;var isToday=todayStr()===day.d,m=nowMin();
+ day.slots.forEach(function(s,i){var el=$('slot'+i);if(!el)return;var a=toMin(s.a),b=toMin(s.b);var all=s.ots.every(function(o,j){return done[day.d+'|s'+i+'o'+j]})&&done[day.d+'|s'+i+'b']&&done[day.d+'|s'+i+'c'];
+  el.classList.toggle('now',isToday&&m>=a-10&&m<=b);el.classList.toggle('done',!!all)})}
+function tick(){tickTimers();var d=new Date();$('clock').textContent=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2)+':'+('0'+d.getSeconds()).slice(-2);
+ var names=['Minggu','Senin','Selasa','Rabu','Kamis','Jumat','Sabtu'];$('dateLine').textContent=names[d.getDay()]+', '+d.getDate()+'/'+(d.getMonth()+1)+'/'+d.getFullYear();
+ var td=todayStr(),day=null;DAYS.forEach(function(x){if(x.d===td)day=x});
+ var nm=d.getHours()*60+d.getMinutes();
+ if(day&&day.kind==='duty'){var evs=events(day),nxt=null;evs.forEach(function(e){if(!nxt&&toMin(e.t)>nm)nxt=e});
+  $('nextLine').textContent=nxt?'Berikutnya '+fmt(nxt.t)+': '+nxt.ti:'Tugas hari ini sudah selesai.';
+  if(armed){evs.forEach(function(e){var key=td+'|'+e.k,diff=nm*60+d.getSeconds()-toMin(e.t)*60;if(diff>=0&&diff<90&&!fired[key]){fired[key]=1;store.set('rapor_fired2',fired);show(e.ti,e.m)}})}}
+ else if(day){$('nextLine').textContent='Hari ini tidak ada tugas petugas rapor.'}
+ else{var up=null;DAYS.forEach(function(x){if(!up&&x.d>td&&x.kind==='duty')up=x});$('nextLine').textContent=up?'Tugas berikutnya: '+up.tab+', '+up.tgl+' Desember, '+up.pos+' (Shift 2, 11.00–16.00).':'Jadwal rapor sudah lewat.'}
+ mark()}
+(function(){var td=todayStr();cur=0;DAYS.forEach(function(x,i){if(x.d===td)cur=i});applyLook();render();tick();setInterval(tick,1000)})();
+</script>
+</body>
+</html>
